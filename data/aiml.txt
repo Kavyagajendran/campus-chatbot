@@ -1,0 +1,153 @@
+B.E. CSE (Artificial Intelligence and Machine Learning)
+ViewData[
+KIT offers a four-year under-graduate B.E., CSE(Artificial Intelligence and Machine Learning) programme which aims to develop a strong foundation by using the principles and technologies that consist of many facets of Artificial Intelligence (AI) including natural language processing, robotics, deep learning, computer vision, reasoning, problem-solving, probabilistic models, and machine learning. This course is best suited for students seeking to build world-class expertise in AI and ML and emerging technologies which help to stand in the crowd and grow careers in the upcoming technological era. The 4-year full-time program presents exposure to hands-on technologies to create applications and solutions for the world that we live in.
+
+ViewData[
+44 LPA
+Highest Salary Package
+
+200 +
+Recuriters
+
+30 +
+Publications
+
+15 +
+Patents
+
+HoD’s MESSAGE
+Welcome to the course B.E CSE with specialization in AI&ML with an intake of 60 seats. The objective of this course is to produce exceptionally talented AI and ML engineers who will revolutionize society through original AI and ML approaches. There is a huge demand for AI and ML experts in majority of fields that need transformation, and AI and ML engineers are among the highest-paid professionals in the world. Students will be able to design and create computer-based applications of varying complexity in the rapidly developing fields of AI&ML through this programme. The students shall be industry ready after practicing the AI and ML-based algorithms, techniques, and tools and their applications to varying industries. The students will explore the practical components of developing AI apps and platforms. This degree will provide expertise in problem solving, analytical skills, and the ability to design intelligent solutions for various business problems. Career options include: Software Engineer, Software Tester, Application Developer, Information and Multimedia Designer, Medical Information Scientist, Technology Developer, IT Specialist, Technical Consultant, Quality Analyst, Information Network Manager, Data Quality Analyst Machine Learning Engineer , AI Engineer, Machine Learning Architect, AI scientist in research and development industries.
+
+Vision of the Department
+
+ To produce competent professionals in Artificial Intelligence and Machine Learning through excellence in education and move the society in interesting and innovative directions
+
+
+Mission of the Department
+
+
+ To Provide technical knowledge on par with Industry to the students through qualified faculty members having knowledge in recent trends and technologies.
+
+ To transform the students into technically proficient professionals in the field of Artificial Intelligence and Machine learning.
+
+ To Provide opportunities for students to improve leadership skills in order to address a variety of societal concerns through team work and innovative projects.
+
+
+Programme Outcomes (POs)
+
+Students graduating from Computer Science and Engineering (Artificial Intelligence and Machine Learning) should be able to:
+
+
+ PO1: Engineering Knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex Artificial Intelligence and Machine Learning problems.
+
+ PO2: Problem Analysis: Identify, formulate, research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and Artificial Intelligence and Machine Learning.
+
+ PO3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations in the field of Artificial Intelligence and Machine Learning.
+
+ PO4: Conduct Investigations of Complex Problems: Using research-based knowledge and Artificial Intelligence & Machine Learning oriented research methodologies including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.
+
+ PO5: Modern Tool Usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex Artificial Intelligence and machine learning engineering activities with an understanding of the limitations.
+
+ PO6: The Engineer and Society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.
+
+ PO7: Environment and Sustainability: Understand the impact of the professional Artificial Intelligence and Machine Learning Engineering solutions in societal and environmental contexts, and demonstrate the knowledge, and need for the sustainable development.
+
+ PO8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+
+ PO9: Individual and Team Work: Function effectively as an individual, and as a member or leader in diverse teams and in multidisciplinary settings.
+
+ PO10: Communication: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+
+ PO11: Project Management and Finance: Demonstrate knowledge and understanding of the Artificial Intelligence and Machine Learning engineering and management principles and apply these to one’s own work, as a member and leader in a team and, to manage projects in multidisciplinary environments.
+
+ PO12: Lifelong Learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.
+
+
+Programme Specific Outcomes (PSOs)
+
+Graduates of Computer Science Engineering (Artificial Intelligence and Machine Learning) Programme should be able to:
+
+
+ PSO1: Apply fundamental concepts of Artificial Intelligence and Machine Learning according to excellence and excitement towards research, to provide elegant solutions to complex problems.
+
+ PSO2: Develop skills to address and solve Artificial Intelligence based social and automate business solutions using cutting edge technologies.
+
+
+Program Educational Objectives (PEOs)
+
+Graduates of Computer Science Engineering (Artificial Intelligence and Machine Learning) Programme should be able to:
+
+
+ PEO1: Graduates will be able to apply their technical knowledge to solve real world problems, with adequate leadership qualities.
+
+ PEO2: Graduates will have the capability to apply their knowledge and skills to identify the cutting edging research and develop the solutions on problems of social relevance.
+
+ PEO3: Graduates will be able to engage in life-long learning by completing advanced software Technologies, certificates, and/or other professional development.
+
+Highlights of the Department
+
+Computer Science and Engineering (AI & ML) is a forward-looking specialization designed to meet the growing technological demands of intelligent systems and automation across various industries.
+
+
+ Focus on Core AI & ML Technologies: The program offers in-depth exposure to Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, and Reinforcement Learning.
+ Cutting-Edge Infrastructure: Equipped with high-performance computing labs and AI-specific resources to facilitate hands-on learning and innovation.
+ Industry-Driven Curriculum: Designed in collaboration with industry experts, the curriculum includes advanced topics like Explainable AI, Predictive Analytics, Edge AI, Computer Vision, and Ethical AI.
+ Real-World Project Exposure: Encourages students to work on live projects, case studies, and capstone projects in collaboration with industry and research organizations.
+ Skill-Oriented Learning: Prepares students with essential skills in programming, data modelling, algorithmic thinking, and decision-making under uncertainty.
+ Experiential Learning Opportunities: Through internships, hackathons, coding competitions, and collaborative research with leading tech companies and academic institutions.
+ Career Readiness: Trains students for high-impact roles such as Machine Learning Engineer, AI Research Scientist, AI Software Developer, NLP Engineer, Robotics Engineer, and Computer Vision Specialist, AI/ML Consultant, Entrepreneur / AI Start-up Founder
+ Interdisciplinary Applications: Opens opportunities in diverse sectors including Healthcare, Finance, Automotive, Agriculture, Cybersecurity, Education, and Smart Manufacturing.
+ Global Collaborations: Offers access to certification programs, MOOCs, and exchange opportunities with reputed universities in India and abroad.
+ Start-up and Innovation Ecosystem: Encourages entrepreneurial thinking and innovation through incubation support, mentorship, and funding opportunities.
+
+
+Lab Facilities
+
+Intel Unnati AI (High Performance Computing) Laboratory
+ Advanced Computing Laboratory in collaboration with C-DAC
+ Machine Learning Laboratory
+ Data Science Laboratory
+ Data Structures Laboratory
+ Database Management and Systems Laboratory
+ Deep Learning Laboratory
+ Big data analytics Laboratory
+ Data Visualization Laboratory
+
+
+
+MoU Signed
+
+AICTE-Juniper Networks AI Driven Campus
+ National Cyber Security Research Council in Cyber Security & Artificial Intelligence
+ NXDEEP CONNECTZ software solutions, Coimbatore
+ Thedush Robotics, Coimbatore
+
+Associated with Various Professional Bodies
+
+
+ CSI (Computer Society of India)
+ ISTE (Indian Society for Technical Education)
+ IEEE
+
+Value Added Programs and Certification Courses
+
+ Coursera (Exclusive Login)
+ Altair (Data Engineering)
+ Infosys Spring Board
+
+Regulation, Curriculum & Syllabi
+
+
+
+
+Faculty
+Know more about our experienced faculty members
+S.No	Faculty Name	Designation	Qualification
+1	Dr.M.Asha Paul	Associate Professor	M.E., Ph.D.
+2	Dr.R.Lakshmana Kumar	Associate Professor	M.E., Ph.D.
+3	Ms.A.Anu Priya	HOD	M.E., (Ph.D.)
+4	Ms.M.Jamunarani	Assistant Professor	M.E.,
+5	Ms.B.Banu Priya	Assistant Professor	M.E.,
+6	Mr.S.Deepan	Assistant Professor	M.E.,
+7	Ms.M.Jannet Emimal	Assistant Professor	M.E.,
+8	Ms.J.Anuja Beula	Assistant Professor	M.E.,

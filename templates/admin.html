@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusGPT - Admin Panel</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .admin-container {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        .admin-content {
+            display: flex;
+            gap: 2rem;
+            height: calc(100vh - 150px);
+        }
+        .file-list {
+            flex: 1;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 1rem;
+            overflow-y: auto;
+        }
+        .file-editor {
+            flex: 3;
+            display: flex;
+            flex-direction: column;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 1rem;
+        }
+        .file-item {
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .file-item:hover, .file-item.active {
+            background: var(--primary-color);
+            color: white;
+        }
+        textarea {
+            flex: 1;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.1);
+            color: var(--text-color);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            padding: 1rem;
+            font-family: monospace;
+            resize: none;
+            margin-bottom: 1rem;
+        }
+        .editor-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        .btn-back {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-container">
+        <div class="admin-header">
+            <div>
+                <h1><i class="fa-solid fa-gear"></i> Knowledge Base Admin</h1>
+                <p>Manage the TXT files used by CampusGPT</p>
+            </div>
+            <a href="/" class="btn btn-back"><i class="fa-solid fa-arrow-left"></i> Back to Chat</a>
+        </div>
+
+        <div class="admin-content">
+            <div class="file-list" id="fileList">
+                <!-- File items will be populated here -->
+            </div>
+            <div class="file-editor">
+                <div class="editor-header">
+                    <h2 id="currentFileName">Select a file</h2>
+                    <button class="btn" id="saveBtn"><i class="fa-solid fa-save"></i> Save Changes</button>
+                </div>
+                <textarea id="fileContent" placeholder="File content will appear here..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentFile = null;
+
+        async function loadFiles() {
+            const response = await fetch('/api/files');
+            const files = await response.json();
+            
+            const fileList = document.getElementById('fileList');
+            fileList.innerHTML = '';
+            
+            files.forEach(file => {
+                const div = document.createElement('div');
+                div.className = 'file-item';
+                div.innerHTML = `<i class="fa-regular fa-file-lines"></i> ${file.name}`;
+                div.onclick = () => selectFile(file, div);
+                fileList.appendChild(div);
+            });
+        }
+
+        function selectFile(file, element) {
+            currentFile = file;
+            
+            // Update active state
+            document.querySelectorAll('.file-item').forEach(el => el.classList.remove('active'));
+            if(element) element.classList.add('active');
+            
+            document.getElementById('currentFileName').innerText = file.name;
+            document.getElementById('fileContent').value = file.content;
+        }
+
+        document.getElementById('saveBtn').onclick = async () => {
+            if (!currentFile) return;
+            
+            const newContent = document.getElementById('fileContent').value;
+            const response = await fetch('/api/files', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    name: currentFile.name,
+                    content: newContent
+                })
+            });
+            
+            const result = await response.json();
+            if (result.status === 'success') {
+                alert('File saved successfully!');
+                currentFile.content = newContent;
+            } else {
+                alert('Error saving file.');
+            }
+        };
+
+        window.onload = loadFiles;
+    </script>
+</body>
+</html>

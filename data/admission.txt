@@ -1,0 +1,136 @@
+Number of Seats Available
+Under Graduate Degree
+Programme	Year of Inception	Total Number of Seats (Regular / 4 Years)	Total Number of Seats (Lateral Entry / 3 Years)
+B.E - Aeronautical Engineering (NBA Accredited)	2010	60	6
+B.Tech - Agricultural Engineering	2017	60	6
+B.Tech - Artificial Intelligence and Data Science	2021	180	18
+B.E - Biomedical Engineering	2017	60	6
+B.Tech - Biotechnology	2017	60	6
+B.E - Computer Science and Engineering (NBA Accredited)	2008	180	18
+B.Tech - Computer Systems and Business Systems	2021	60	6
+B.E - Computer Science and Engineering (AI & ML)	2023	60	6
+B.E - Computer Science and Engineering (Cyber Security)	2025	60	-
+B.E - Electronics and Communication Engineering (NBA Accredited)	2008	120	12
+B.E - Electrical and Electronics Engineering (NBA Accredited)	2008	60	6
+B.E - Mechanical Engineering (NBA Accredited)	2009	60	6
+B.E - Electronics Engineering (VLSI Design and Technology)	2024	60	6
+
+Post Graduate Degree
+Programme	Year of Inception	Total Number of Seats (Regular /2 Years)
+M.E - Computer Science and Engineering	2012	18
+M.E - VLSI Design	2012	18
+M.E - Power System Engineering	2013	18
+M.E - Applied Electronics	2013	9
+M.E - Engineering Design	2014	18
+MBA - Master of Business Administration	2009	60
+MCA - Master of Computer Application	2011	30
+
+Research Centres
+S.No.	Courses	Year of Sanction
+1	Chemistry	2016-2017
+2	Electronics and Communication Engineering	2017-2018
+3	Electrical and Electronics Engineering	2017-2018
+4	Mechanical Engineering	2017-2018
+5	Computer Science and Engineering	2023-2024
+6	Physics	2023-2024
+7	Biotechnology	2023-2024
+
+Admission Criteria
+B.E./ B.Tech Degree Programme - First Year
+ Based on the cut off marks obtained in the higher secondary (10+2) examination.
+ Cut off mark = 200 (100 for Mathematics and 100 for Physics + Chemistry)
+B.E/ B.Tech Degree Programme - Direct Second Year Lateral Entry
+Based on the percentage marks obtained in the Diploma (10+3/12+2) examination.
+M.E/M.Tech Degree Programme
+ Based on the entrance (TANCET) marks conducted by the Anna University & Association of Management of Coimbatore Anna University Affiliated Colleges.
+Master of Business Administration (MBA) Degree
+ Based on the entrance (TANCET) marks conducted by the Anna University & Association of Management of Coimbatore Anna University Affiliated Colleges.
+Master of Computer Application (MCA) Degree
+Based on the entrance (TANCET) marks conducted by the Anna University & Association of Management of Coimbatore Anna University Affiliated Colleges.
+Eligibility Criteria
+
+Qualifying Examinations and Eligibility:
+
+A pass in the HSC (Academic) or its equivalent with a minimum average percentage in the related subjects put together as given below.
+
+Programme	Communal Category	Eligibility Minimum Marks in relevant subjects- average %
+Engineering and Technology First Year B.E/B.Tech UG Degree Courses (4 Years Duration)	OC	45%
+All other reserved categories BC/MBC/SC/ST	40%
+
+Vocational Courses prescribed for B.E / B. Tech. Degree Admission:
+
+Group Code	Name of the Vocational Subjects
+421	General Machinist
+422	Electrical Machines and Appliances
+423	Electronic Equipments
+424	Draughtsman Civil
+425	Auto Mechanic
+426	Textile Technology
+
+M.E
+
+a) B.E/B.Tech (or)
+b) 10+2+AMIE*
+
+Eligibility qualification for admission to various M.E/M.Tech degree programmes (TANCET 2019)
+Engineering Design	B.E/B.Tech
+Mechanical Engineering
+ Automobile Engineering
+ Production Engg./Tech.
+ Manufacturing Engg./Tech.
+ Industrial Engineering
+ Mechatronics
+ Marine Engineering
+ Aeronautical Engineering
+Power Systems Engineering	B.E/B.Tech
+Electrical and Electronics Engineering
+VLSI Design	B.E/B.Tech
+ Electronics Engineering
+Electronics and Communication Engineering
+ Electrical and Electronics Engineering
+Instrumentation Engineering
+ Electronics and Instrumentation Engineering
+ Instrumentation and Control Engineering
+ Computer Science and Engineering
+ Information Technology
+Computer Science and Engineering	B.E/B.Tech
+Electronics and Communication Engineering
+ Information Technology
+Computer Science and Engineering
+Computer Hardware and Software
+ Software Engineering
+ Electronics Engineering
+Applied Electronics	B.E/B.Tech
+ Electronics and Communication Engineering
+ Electrical and Electronics Engineering
+ Instrumentation Engineering
+ Electronics and Instrumentation Engineering
+ Instrumentation and Control Engineering
+ Computer Science and Engineering
+ Information Technology
+ Electronics Engineering
+
+M.B.A
+A pass in a recognized Bachelor’s degree of minimum 3 years duration and obtained at least 50% (45% in the case of candidates belonging to reserved category) in the qualifying degree examination.
+
+(a) 10+2+3years pattern
+(or)
+(b) 10+3 years Diploma + 3 years pattern
+(or)
+(c) B.E/B.Tech./B.Arch./B.Pharm.
+(or)
+(d) 10+2+AMIE*
+(or)
+(e) 10+3 Years diploma + AMIE*
+
+* Candidates with Section ‘A’ & ‘B’ certificates (A.M.I.E.) and other similar certificates of professional bodies viz. Aeronautical Society of India etc., recognised by the Ministry of Human Resource Development, Govt. of India and enrolled before 31.5.2013 are considered to be equivalent to B.E / B.Tech. Degree holders, only with 2 years regular full time experience in the relevant field after successful completion of the course including project work. An experience certificate has to be produced by the candidates.
+
+M.C.A
+Passed BCA/ Bachelor Degree in Computer Science Engineering or equivalent Degree.
+(or)
+Passed B.Sc./B.Com./B.A. with Mathematics at 10+2 Level or at Graduation Level (with additional bridge Courses as per the norms of the concerned University).
+
+Obtained at least 50% marks (45% marks in case of candidates belonging to reserved category) in the qualifying Examination.
+
+For Admission Contact
+99655 90056 / 99655 90076 / 99655 90035

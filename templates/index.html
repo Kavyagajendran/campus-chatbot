@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusGPT - Multi-Agent College Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h2>CampusGPT</h2>
+                </div>
+                <p class="subtitle">Multi-Agent Assistant</p>
+            </div>
+
+            <div class="theme-toggle">
+                <!-- Theme toggle removed (Light theme only) -->
+            </div>
+            <div class="admin-link">
+                <a href="/admin"><i class="fa-solid fa-gear"></i> Knowledge Admin Panel</a>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>How can I help you today?</h1>
+                    <p>Ask anything about admissions, placements, hostel, exams, and more.</p>
+                </div>
+            </header>
+
+            <div class="chat-container" id="chatContainer">
+                <div class="message bot-message">
+                    <div class="message-content glassmorphism">
+                        <div class="role-badge"><i class="fa-solid fa-robot"></i> Campus Assistant</div>
+                        <p>Hi welcome to KIT-Kalaignarkarunanidhi Institute of Technology<br><br>How may i help you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                <div class="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- Suggestions -->
+            <div class="suggestions">
+                <button class="suggestion-btn"
+                    onclick="sendSuggestion('What is the highest placement package?')">Placement details</button>
+                <button class="suggestion-btn" onclick="sendSuggestion('What is the fee for AIML?')">Department
+                    fees</button>
+                <button class="suggestion-btn" onclick="sendSuggestion('What are the hostel facilities?')">Hostel
+                    facilities</button>
+                <button class="suggestion-btn" onclick="sendSuggestion('When are the final exams?')">Exam
+                    schedule</button>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-wrapper glassmorphism">
+                    <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+                    <button id="sendBtn" class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
